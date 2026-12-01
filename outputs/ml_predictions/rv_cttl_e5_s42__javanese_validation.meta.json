@@ -1,0 +1,31 @@
+{
+  "tag": "rv_cttl_e5_s42",
+  "lang": "javanese",
+  "split": "validation",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "outputs\\adapters\\rv_cttl_javanese_k64_e5_s42",
+  "quant": "4bit",
+  "shots": [],
+  "gen_config": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "max_new_tokens": 200
+  },
+  "prompt_template": "instruction + '\\n\\n' + input, chat template Qwen (system default)",
+  "n": 100,
+  "n_empty": 0,
+  "n_hit_max": 0,
+  "n_cleaned_changed": 0,
+  "peak_vram_gb": 1.37,
+  "created_utc": "2026-11-23T02:25:41.121781+00:00",
+  "env": {
+    "python": "3.12.0",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.18.0",
+    "gpu": "NVIDIA GeForce RTX 2060"
+  }
+}

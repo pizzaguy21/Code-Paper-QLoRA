@@ -1,0 +1,10 @@
+/.venv/
+/data/
+/outputs/adapters/
+/outputs/merged/
+/outputs/spac/
+__pycache__/
+/test_tmp/
+human_eval_key.csv
+human_key_*.csv
+.pytest_cache/

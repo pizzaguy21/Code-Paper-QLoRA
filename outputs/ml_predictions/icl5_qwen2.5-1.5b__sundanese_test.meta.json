@@ -1,0 +1,37 @@
+{
+  "tag": "icl5_qwen2.5-1.5b",
+  "lang": "sundanese",
+  "split": "test",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "quant": "4bit",
+  "shots": [
+    "train-93",
+    "train-23",
+    "train-231",
+    "train-203",
+    "train-188"
+  ],
+  "gen_config": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "max_new_tokens": 200
+  },
+  "prompt_template": "instruction + '\\n\\n' + input, chat template Qwen (system default)",
+  "n": 400,
+  "n_empty": 0,
+  "n_hit_max": 20,
+  "n_cleaned_changed": 1,
+  "peak_vram_gb": 1.57,
+  "created_utc": "2026-11-21T17:05:02.395433+00:00",
+  "env": {
+    "python": "3.12.0",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.18.0",
+    "gpu": "NVIDIA GeForce RTX 2060"
+  }
+}
